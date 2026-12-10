@@ -1,0 +1,17 @@
+================================================================
+  이 패치에 함께 들어 있는 오픈소스
+================================================================
+
+1) BepInEx  (payload\loader)
+   https://github.com/BepInEx/BepInEx
+   라이선스 : MIT  — BepInEx-LICENSE.txt
+
+2) HarmonyX  (BepInEx\core\0Harmony.dll)
+   https://github.com/BepInEx/HarmonyX
+   라이선스 : MIT  — HarmonyX-LICENSE.txt
+
+   BepInEx 배포본에 포함된 Mono.Cecil, MonoMod 도 MIT 라이선스입니다.
+   https://github.com/jbevain/cecil
+   https://github.com/MonoMod/MonoMod
+
+한글 표시에는 게임에 이미 들어 있는 폰트를 사용하며, 폰트 파일은 이 패치에 포함되지 않습니다.

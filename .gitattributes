@@ -1,0 +1,14 @@
+# 기본: 텍스트 파일은 LF로 저장
+* text=auto eol=lf
+
+# 윈도우에서 실행하거나 메모장으로 여는 파일은 CRLF
+*.bat    text eol=crlf
+*.ps1    text eol=crlf
+*.cs     text eol=crlf
+*.csproj text eol=crlf
+dist_src/**/*.txt text eol=crlf
+
+# 바이너리
+*.png binary
+*.zip binary
+*.dll binary

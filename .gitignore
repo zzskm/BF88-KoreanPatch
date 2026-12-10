@@ -1,0 +1,25 @@
+# ── 저작권 보호: 게임에서 추출한 원문/에셋은 절대 커밋하지 않는다 ──
+# 작업 시트(EN/JP/ZHS 원문 포함)는 각자 자기 게임에서 생성해 로컬에서만 사용
+work/
+*.csv
+*.xlsx
+# 디컴파일 결과, 게임 파일 사본
+decomp/
+*.assets
+*.resS
+*.resource
+Assembly-CSharp*.dll
+
+# ── 빌드 산출물 ──
+bin/
+obj/
+dist/
+*.user
+.vs/
+
+# ── 파이썬 ──
+.venv/
+__pycache__/
+
+# 다운로드 캐시 (BepInEx zip)
+.cache/
