@@ -72,7 +72,8 @@
     게임 폴더\BepInEx\plugins\BF88KoreanPatch\ko_missing.txt 를 첨부해 제보해 주세요.
   · 그 밖의 오류 → 게임 폴더\BepInEx\LogOutput.log 를 첨부해 제보해 주세요.
   · 제보는 https://github.com/zzskm/BF88-KoreanPatch/issues 에 남겨 주세요.
-    GitHub 계정이 없으면 배포 게시글(스팀 가이드 등)의 댓글도 괜찮습니다.
+    GitHub 계정이 없으면 루리웹 배포글 댓글로 남겨 주셔도 됩니다.
+    https://bbs.ruliweb.com/pc/board/300007/read/2360867
 
 
 ■ 저작권

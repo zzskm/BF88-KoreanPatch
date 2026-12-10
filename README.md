@@ -29,7 +29,7 @@ Black Future '88(Steam)에 **한국어를 별도 언어로 추가**하는 팬 �
 - **번역을 직접 고치고 싶어요.** 게임 폴더의 `BepInEx/plugins/BF88KoreanPatch/KO.txt`에서 `=` 뒤의 한국어만 고치면, 게임으로 알트탭할 때 바로 반영됩니다. 규칙은 zip 안의 `읽어주세요.txt`에 있습니다.
 
 ### 제보
-오역, 어색한 문구, 영어로 남은 곳, 글자 깨짐은 [Issues](../../issues)에 남겨 주세요.
+오역, 어색한 문구, 영어로 남은 곳, 글자 깨짐은 [Issues](../../issues)에 남겨 주세요. GitHub 계정이 없으면 [루리웹 배포글](https://bbs.ruliweb.com/pc/board/300007/read/2360867) 댓글로 남겨 주셔도 됩니다.
 - 영어로 남은 곳: 게임 폴더 `BepInEx\plugins\BF88KoreanPatch\ko_missing.txt`를 첨부해 주세요.
 - 그 밖의 오류: 게임 폴더 `BepInEx\LogOutput.log`를 첨부해 주세요.
 - 화면 캡처가 있으면 가장 빠릅니다. 영어 원문은 한두 줄 인용으로 충분합니다.
